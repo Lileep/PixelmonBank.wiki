@@ -13,9 +13,9 @@ You can also translate it yourself if there're no language files about your lang
 Welcome to send me your language file if you'd like to do the translation! :)
 
 
-## 2. Specify `language` in `config/pixelmonbank/config.cfg` file
+## 2. Specify `server-language` in `config/pixelmonbank/config.cfg` file
 
-Find `language` in `general` category, then change the code to your language code like `fr_fr`.
+Find `server-language` in `general` category, then change the code to your language code like `fr_fr`.
 
 ## 3. Reload/Restart server after the first 2 steps are completed.
 
