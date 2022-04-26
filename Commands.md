@@ -40,3 +40,10 @@ Get all your pixelmons from Pixelmon Bank.
 > /pixelmonbank delall <player_uuid>
 
 Delete all pixelmons of `<player_uuid>` from Pixelmon Bank.
+
+
+## Reload
+
+> /pixelmonbank reload
+
+Reload this mod to apply changes.
