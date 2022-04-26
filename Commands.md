@@ -1,5 +1,5 @@
 Pixelmon Bank commands has several aliases: 
-`pixelbank`, `pbank`, `pbk`
+`pixelbank`, `pokemonbank`, `pokebank`, `pbank`, `pbk`
 
 ## Send
 
@@ -12,9 +12,11 @@ Add `-f` parameter to force send if one is admin.
 
 ## See
 
-> /pixelmonbank see
+> /pixelmonbank see [<page_number>]
 
 See all your pixelmons in Pixelmon Bank.
+
+Specify a page number to directly see that page. Leave it blank to see the 1st page.
 
 
 ## Get
@@ -31,3 +33,10 @@ This command is often executed in `pixelmonbank see` GUI.
 > /pixelmonbank getall
 
 Get all your pixelmons from Pixelmon Bank.
+
+
+## Delete all
+
+> /pixelmonbank delall <player_uuid>
+
+Delete all pixelmons of `<player_uuid>` from Pixelmon Bank.
