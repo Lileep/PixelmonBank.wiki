@@ -17,7 +17,7 @@ Additionally, you can use `pixelmonbank.admin.bypass` perm node to force send pi
 
 ## Delete all
 
-> pixelmonbank.admin.delall
+> pixelmonbank.admin.delete
 
 
 ## Reload
