@@ -37,9 +37,11 @@ Get all your pixelmons from Pixelmon Bank.
 
 ## Delete all
 
-> /pixelmonbank delall <player_uuid>
+> /pixelmonbank deleteall <player_uuid>
 
 Delete all pixelmons of `<player_uuid>` from Pixelmon Bank.
+
+Has an alias: `pbk delall <player_uuid>`
 
 
 ## Reload
