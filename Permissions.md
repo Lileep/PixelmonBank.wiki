@@ -13,3 +13,13 @@ Additionally, you can use `pixelmonbank.admin.bypass` perm node to force send pi
 ## Get & Get all
 
 > pixelmonbank.user.get
+
+
+## Delete all
+
+> pixelmonbank.admin.delall
+
+
+## Reload
+
+> pixelmonbank.admin.reload
