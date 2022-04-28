@@ -10,7 +10,7 @@ Then extract and put those language files into the `config/pixelmonbank/locale` 
 
 You can also translate it yourself if there're no language files about your language. 
 
-Welcome to send me your language file if you'd like to do the translation! :)
+Welcome to send me your language file if you'd like to contribute to translation! :)
 
 
 ## 2. Specify `server-language` in `config/pixelmonbank/config.cfg` file
