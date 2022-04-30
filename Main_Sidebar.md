@@ -9,3 +9,6 @@
     - [[权限|Permissions-中文(简体)]]
     - [[更改语言|Change languages-中文(简体)]]
 - 中文(繁體)
+    - [[命令|Commands-中文(繁體)]]
+    - [[權限|Permissions-中文(繁體)]]
+    - [[更改語言|Change languages-中文(繁體)]]
