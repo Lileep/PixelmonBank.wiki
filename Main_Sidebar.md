@@ -5,4 +5,5 @@
     - [[Change languages]]
 - にほんご
 - 中文(简体)
+    - [[命令|Commands-中文(简体)]]
 - 中文(繁體)
