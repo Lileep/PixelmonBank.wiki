@@ -2,7 +2,7 @@
 
 > pixelmonbank.user.send
 
-Additionally, you can use `pixelmonbank.admin.bypass` perm node to force send pixelmons with command param `-f`.
+另外，您可以使用权限`pixelmonbank.admin.bypass`并配合参数`-f`来强制发送宝可梦
 
 
 ## 查看
