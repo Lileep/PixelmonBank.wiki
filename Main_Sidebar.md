@@ -1,7 +1,7 @@
 - [[Home]]
 - English
     - [[Commands]]
-    - [[Perimissions]]
+    - [[Permissions]]
     - [[Change languages]]
 - にほんご
 - 中文(简体)
