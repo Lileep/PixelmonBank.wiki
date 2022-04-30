@@ -1,0 +1,8 @@
+- [[Home]]
+- English
+    - [[Commands]]
+    - [[Perimissions]]
+    - [[Change languages]]
+- にほんご
+- 中文(简体)
+- 中文(繁體)
