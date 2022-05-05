@@ -1,24 +1,51 @@
-如果您希望更改寶可夢銀行的語言，您需要參考以下幾步：
+寶可夢銀行的命令有如下簡寫：
+`pixelbank`, `pokemonbank`, `pokebank`, `pbank`, `pbk`
 
-## 1. 將語言文件放入`config/pixelmonbank/locale`文件夾
+## 發送
 
-您需要前往本項目的`release`界面下載發布版本對應的`locale.zip`文件
+> /pixelmonbank send <位置>
 
-隨後解壓並將這些語言文件放入`config/pixelmonbank/locale`文件夾
+將您同行隊伍中`<位置>`的寶可夢發送至寶可夢銀行
 
-**PS:**
-
-如果語言文件中沒有您使用的語言，您也可以自行翻譯
-
-若您有意爲翻譯做出一份貢獻，也歡迎將您使用的語言文件發送給我 :)
+如果您擁有管理員權限，可以使用參數`-f`來強製發送
 
 
-## 2. 在`config/pixelmonbank/config.cfg`文件中指定`server-language`
+## 查看
 
-在配置文件的`general`類目下找到`server-language`，將其更改爲您的語言代碼，例如`fr_fr`
+> /pixelmonbank see [<頁碼>]
 
-## 3. 完成前2步後重載/重啓服務器
+查看您在寶可夢銀行中寄存的所有寶可夢
 
-在前2步操作無誤後，使用`/pbk reload`或直接重啓您的服務器即可應用語言更改
+可填寫頁碼來直接查看指定頁。留空以查看第一頁
 
-如有問題，歡迎提問 :)
+
+## 取出
+
+> /pixelmonbank get <寶可夢uuid>
+
+從寶可夢銀行中取出UUID為`<寶可夢uuid>`的寶可夢
+
+該命令通常在`pixelmonbank see`命令所打開的界面中被執行
+
+
+## 取出全部
+
+> /pixelmonbank getall
+
+取出您在寶可夢銀行中寄存的全部寶可夢
+
+
+## 刪除全部
+
+> /pixelmonbank deleteall <玩家uuid>
+
+從寶可夢銀行中刪除玩家`<玩家uuid>`的所有寶可夢
+
+有一個簡寫：`pbk delall <玩家uuid>`
+
+
+## 重載
+
+> /pixelmonbank reload
+
+重載本mod來應用配置更改
