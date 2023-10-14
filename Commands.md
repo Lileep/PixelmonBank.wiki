@@ -7,7 +7,7 @@ Pixelmon Bank commands has several aliases:
 
 Send out your pixelmon in `<slot>` to Pixelmon Bank.
 
-Add `-f` parameter to force send if one is admin.
+Add `-f` parameter to force send if you're an admin.
 
 
 ## See
