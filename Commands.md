@@ -48,4 +48,6 @@ Has an alias: `pbk delall <player_uuid>`
 
 > /pixelmonbank reload
 
-Reload this mod to apply changes. Note that if you changed SQL details, it's recommend to restart your server instead of reloading the config.
+Reload this mod to apply changes.
+
+Note that if you changed SQL details, it's recommend to restart your server instead of reloading the config.
