@@ -1,4 +1,4 @@
-宝可梦银行的命令有如下简写：
+宝可梦银行的命令以`pixelmonbank`为开头，除此之外还有以下的简写：
 `pixelbank`, `pokemonbank`, `pokebank`, `pbank`, `pbk`
 
 ## 发送
