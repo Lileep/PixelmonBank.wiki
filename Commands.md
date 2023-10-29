@@ -21,9 +21,9 @@ Specify a page number to directly see that page. Leave it blank to see the 1st p
 
 ## Get
 
-> /pixelmonbank get <pixelmon_uuid>
+> /pixelmonbank get <id>
 
-Get pokemons which has uuid `<pixelmon_uuid>` from Pixelmon Bank.
+Get pokemons which has an integer id `<id>` in database from Pixelmon Bank.
 
 This command is often executed in `pixelmonbank see` GUI.
 
@@ -37,11 +37,11 @@ Get all your pokemons from Pixelmon Bank.
 
 ## Delete all
 
-> /pixelmonbank deleteall <player_uuid>
+> /pixelmonbank deleteall <player_name>
 
-Delete all pokemons of `<player_uuid>` from Pixelmon Bank.
+Delete all pokemons of `<player_name>` from Pixelmon Bank.
 
-Has an alias: `pbk delall <player_uuid>`
+It has an alias: `pbk delall <player_name>`
 
 
 ## Reload
