@@ -1,4 +1,4 @@
-寶可夢銀行的命令有如下簡寫：
+寶可夢銀行的命令以`pixelmonbank`爲開頭，除此之外還有以下的簡寫：
 `pixelbank`, `pokemonbank`, `pokebank`, `pbank`, `pbk`
 
 ## 發送
