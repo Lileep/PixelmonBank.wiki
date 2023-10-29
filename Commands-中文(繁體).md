@@ -23,7 +23,7 @@
 
 > /pixelmonbank get <寶可夢uuid>
 
-從寶可夢銀行中取出UUID為`<寶可夢uuid>`的寶可夢
+從寶可夢銀行中取出數據庫中數字id爲`<id>`的寶可夢
 
 該命令通常在`pixelmonbank see`命令所打開的界面中被執行
 
@@ -37,11 +37,11 @@
 
 ## 刪除全部
 
-> /pixelmonbank deleteall <玩家uuid>
+> /pixelmonbank deleteall <玩家名>
 
-從寶可夢銀行中刪除玩家`<玩家uuid>`的所有寶可夢
+從寶可夢銀行中刪除玩家`<玩家名>`的所有寶可夢
 
-有一個簡寫：`pbk delall <玩家uuid>`
+有一個簡寫：`pbk delall <玩家名>`
 
 
 ## 重載
