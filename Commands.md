@@ -1,4 +1,4 @@
-Pixelmon Bank commands has several aliases: 
+Pixelmon Bank commands begin with `pixelmonbank`, they also have several aliases: 
 `pixelbank`, `pokemonbank`, `pokebank`, `pbank`, `pbk`
 
 ## Send
