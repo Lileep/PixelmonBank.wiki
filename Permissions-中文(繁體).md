@@ -1,4 +1,4 @@
-在某些 Bukkit 伺服器（例如 Arclight）中，您可能需要在使用其他子指令之前給予玩家`minecraft.command.<command_prefix>`權限
+在某些 Bukkit 伺服器（例如 Arclight）中，您可能需要先給予玩家`minecraft.command.<command_prefix>`權限，再給予玩家其他的子指令權限。這樣玩家才能夠使用其他子指令
 
 `<command_prefix>`是各種指令別名的開頭，例如`pixelmonbank`、`pbk`、`pbank`等
 
