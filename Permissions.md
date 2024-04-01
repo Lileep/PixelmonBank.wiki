@@ -1,3 +1,7 @@
+In some Bukkit servers like Arclight, you may need to give `minecraft.command.<command_prefix>` permission to players before using other sub commands.
+
+`<command_prefix>` is the beginning of various command aliases, such as `pixelmonbank`, `pbk`, `pbank`, etc.
+
 ## Send
 
 > pixelmonbank.user.send
